@@ -1,6 +1,5 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  // Inherits https://forgejo.jansauer.dev/jansauer/renovate-config
   "extends": ["customManagers:dockerfileVersions"],
   "additionalBranchPrefix": "{{parentDir}}-",
   "packageRules": [
