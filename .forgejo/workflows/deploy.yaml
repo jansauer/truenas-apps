@@ -13,7 +13,7 @@ jobs:
   make:
     runs-on: docker
     container:
-      image: cimg/node:26.15.0@sha256:4fa101cf801f11b99256f376f354f7819a209753128c23e40a8384cefbc398b6
+      image: cimg/node:26.15.1@sha256:2c82624604da9cc0fc67ab744e913c72c15a7bd65ad2f1add6fa41ae272781da
       options: --user root
     steps:
       - name: Check out the repository
