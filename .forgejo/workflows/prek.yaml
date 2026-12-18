@@ -8,7 +8,7 @@ on:
 jobs:
   prek:
     runs-on: docker
-    container: node:26.15.1-trixie@sha256:e0192348de98b1a903e93995ae2f2b1a519872c1757ff3dedeea27b77a2d2acf
+    container: node:26.15.1-trixie@sha256:f7efbd697621b9f37c18767f5e02f116b2301818fb967b56ee7c049fa5d64be4
     steps:
       - name: Check out the pull request
         uses: https://data.forgejo.org/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
