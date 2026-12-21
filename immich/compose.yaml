@@ -9,6 +9,7 @@ services:
       REDIS_HOSTNAME: valkey
     volumes:
       - /mnt/applications/immich/upload:/data
+      - /mnt/applications/immich/cache:/cache
       - /etc/localtime:/etc/localtime:ro
     networks:
       default:
