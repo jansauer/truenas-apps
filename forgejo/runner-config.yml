@@ -1,0 +1,34 @@
+log:
+  level: info
+  job_level: info
+
+runner:
+  capacity: 1
+  envs:
+    GRADLE_USER_HOME: /cache/gradle
+    NPM_CONFIG_CACHE_DIR: /cache/npm
+    PLAYWRIGHT_BROWSERS_PATH: /cache/ms-playwright
+    DOCKER_DEFAULT_PLATFORM: linux/amd64
+  labels:
+    - docker
+    - truenas
+
+cache:
+  enabled: true
+  dir: /cache
+  host: runner
+
+container:
+  network: forgejo_default
+  options: --volume /mnt/applications/forgejo/cache:/cache
+  valid_volumes:
+    - /mnt/applications/forgejo/cache
+    - /mnt/applications/forgejo/renovate
+  docker_host: unix:///var/run/docker.sock
+
+server:
+  connections:
+    jansauer:
+      url: http://app:3000/
+      uuid: "[MASKED]"
+      token: "[MASKED]"
