@@ -31,3 +31,6 @@ jobs:
         env:
           OP_SERVICE_ACCOUNT_TOKEN: ${{ secrets.OP_SERVICE_ACCOUNT_TOKEN }}
         run: make
+
+      - name: Remove unused Docker images
+        run: make cleanup
