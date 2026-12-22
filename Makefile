@@ -21,4 +21,4 @@ $(APPS): set-context
 	op run --env-file=../.env -- docker compose up -d $$no_start --remove-orphans
 
 cleanup: set-context
-	docker image prune --all $(if $(filter true,$(CI)),--force)
+	docker image prune --all --filter "until=672h" --force
