@@ -35,19 +35,13 @@ services:
       disable: true
     restart: unless-stopped
     labels:
-      - pangolin.proxy-resources.paperless.name=Paperless
-      - pangolin.proxy-resources.paperless.full-domain=paperless.${DOMAIN}
-      - pangolin.proxy-resources.paperless.protocol=http
-      - pangolin.proxy-resources.paperless.auth.sso-enabled=true
-      - pangolin.proxy-resources.paperless.targets[0].method=http
-      - pangolin.proxy-resources.paperless.targets[0].hostname=paperless
-      - pangolin.proxy-resources.paperless.targets[0].port=8000
-      - pangolin.proxy-resources.paperless.targets[0].healthcheck.hostname=paperless
-      - pangolin.proxy-resources.paperless.targets[0].healthcheck.port=8000
-      - pangolin.proxy-resources.paperless.targets[0].healthcheck.path=/
-      - pangolin.proxy-resources.paperless.rules[0].action=allow
-      - pangolin.proxy-resources.paperless.rules[0].match=path
-      - pangolin.proxy-resources.paperless.rules[0].value=/api/*
+      - pangolin.private-resources.paperless.name=Paperless
+      - pangolin.private-resources.paperless.mode=http
+      - pangolin.private-resources.paperless.destination=paperless
+      - pangolin.private-resources.paperless.destination-port=8000
+      - pangolin.private-resources.paperless.full-domain=paperless.${DOMAIN}
+      - pangolin.private-resources.paperless.scheme=http
+      - pangolin.private-resources.paperless.ssl=true
     depends_on:
       - postgres
       - valkey
