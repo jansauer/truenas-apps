@@ -20,7 +20,6 @@ services:
       - pangolin.private-resources.audiobookshelf.full-domain=audiobookshelf.${DOMAIN}
       - pangolin.private-resources.audiobookshelf.scheme=http
       - pangolin.private-resources.audiobookshelf.ssl=true
-      - pangolin.private-resources.audiobookshelf.roles[0]=Admin
 
 networks:
   default:
