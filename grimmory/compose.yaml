@@ -45,7 +45,7 @@ services:
       - pangolin.proxy-resources.grimmory.rules[3].value=/assets/pdfium/*
 
   mariadb:
-    image: lscr.io/linuxserver/mariadb:11.8.10@sha256:47ccee764b4749c5071013575333f5a24c50b0aba678179b3fd30637cbcce7ee
+    image: lscr.io/linuxserver/mariadb:11.8.10@sha256:b08af57f55bc978acbbe211f82c6b343aaa4756a21caaea454efa9694b8dfa0d
     environment:
       - PUID=1000
       - PGID=1000
