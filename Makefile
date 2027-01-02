@@ -17,8 +17,7 @@ set-context:
 $(APPS): set-context
 	@printf "\033[1;34mDeploying %s...\033[0m\n" "$@" && \
 	cd $@ && \
-	no_start="$$(awk 'tolower($$1) == "x-no-start:" && tolower($$2) == "true" { found = 1 } END { print found ? "--no-start" : "" }' compose.yaml)" && \
-	op run --env-file=../.env -- docker compose up -d $$no_start --remove-orphans
+	op run --env-file=../.env -- docker compose up -d --remove-orphans
 
 cleanup: set-context
 	docker image prune --all --filter "until=672h" --force
