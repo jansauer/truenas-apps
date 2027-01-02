@@ -13,31 +13,14 @@ services:
           - audiobookshelf
     restart: unless-stopped
     labels:
-      - pangolin.proxy-resources.audiobookshelf.name=Audiobookshelf
-      - pangolin.proxy-resources.audiobookshelf.full-domain=audiobookshelf.${DOMAIN}
-      - pangolin.proxy-resources.audiobookshelf.protocol=http
-      - pangolin.proxy-resources.audiobookshelf.auth.sso-enabled=true
-      - pangolin.proxy-resources.audiobookshelf.targets[0].method=http
-      - pangolin.proxy-resources.audiobookshelf.targets[0].hostname=audiobookshelf
-      - pangolin.proxy-resources.audiobookshelf.targets[0].port=80
-      - pangolin.proxy-resources.audiobookshelf.targets[0].healthcheck.hostname=audiobookshelf
-      - pangolin.proxy-resources.audiobookshelf.targets[0].healthcheck.port=80
-      - pangolin.proxy-resources.audiobookshelf.targets[0].healthcheck.path=/healthcheck
-      - pangolin.proxy-resources.audiobookshelf.rules[0].action=allow
-      - pangolin.proxy-resources.audiobookshelf.rules[0].match=path
-      - pangolin.proxy-resources.audiobookshelf.rules[0].value=/auth/*
-      - pangolin.proxy-resources.audiobookshelf.rules[1].action=allow
-      - pangolin.proxy-resources.audiobookshelf.rules[1].match=path
-      - pangolin.proxy-resources.audiobookshelf.rules[1].value=/api/*
-      - pangolin.proxy-resources.audiobookshelf.rules[2].action=allow
-      - pangolin.proxy-resources.audiobookshelf.rules[2].match=path
-      - pangolin.proxy-resources.audiobookshelf.rules[2].value=/socket.io/
-      - pangolin.proxy-resources.audiobookshelf.rules[3].action=allow
-      - pangolin.proxy-resources.audiobookshelf.rules[3].match=path
-      - pangolin.proxy-resources.audiobookshelf.rules[3].value=/ping
-      - pangolin.proxy-resources.audiobookshelf.rules[4].action=allow
-      - pangolin.proxy-resources.audiobookshelf.rules[4].match=path
-      - pangolin.proxy-resources.audiobookshelf.rules[4].value=/status
+      - pangolin.private-resources.audiobookshelf.name=Audiobookshelf
+      - pangolin.private-resources.audiobookshelf.mode=http
+      - pangolin.private-resources.audiobookshelf.destination=audiobookshelf
+      - pangolin.private-resources.audiobookshelf.destination-port=80
+      - pangolin.private-resources.audiobookshelf.full-domain=audiobookshelf.${DOMAIN}
+      - pangolin.private-resources.audiobookshelf.scheme=http
+      - pangolin.private-resources.audiobookshelf.ssl=true
+      - pangolin.private-resources.audiobookshelf.roles[0]=Admin
 
 networks:
   default:
