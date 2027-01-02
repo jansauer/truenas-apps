@@ -10,7 +10,6 @@ Cool app's that I self-host on my TrueNAS server.
 - [Immich](./immich)
 - [Karakeep](./karakeep)
 - [Newt](./newt)
-- [Overpass](./overpass)
 - [Paperless-ngx](./paperless-ngx)
 - [Plex](./plex)
 
@@ -28,6 +27,7 @@ Cool app's that I self-host on my TrueNAS server.
 - [HabitSync](https://forgejo.jansauer.dev/jansauer/truenas-apps/src/commit/de7a9039caa17d0423edae57f99263709e74f2cf/habitsync)
 - [Open WebUI](https://forgejo.jansauer.dev/jansauer/truenas-apps/src/commit/0929f572029ef40db00f45e3d72eff97f7607a48/openwebui)
 - [Trek](https://forgejo.jansauer.dev/jansauer/truenas-apps/src/commit/1ec3f28ee8a856a83cf59e26c17144f84267df55/trek)
+- [Overpass](https://forgejo.jansauer.dev/jansauer/truenas-apps/src/commit/5d57454525e56da8c5fb5467dda736ed2634c7b6/overpass)
 
 ## Quickstart
 
